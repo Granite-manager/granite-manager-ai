@@ -1,0 +1,12 @@
+{
+  "name": "granite-manager",
+  "version": "1.0.0",
+  "description": "Work in Granite Manager from Claude Code: deals, customers, quotes, schedule, invoices and stones. Sign in once; no API key.",
+  "author": {
+    "name": "Granite Manager",
+    "url": "https://granite-manager.com"
+  },
+  "homepage": "https://granite-manager.com",
+  "repository": "https://github.com/Granite-manager/granite-manager-ai",
+  "keywords": ["crm", "countertops", "granite", "mcp"]
+}

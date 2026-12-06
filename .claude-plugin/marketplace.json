@@ -1,0 +1,17 @@
+{
+  "name": "granite-manager",
+  "owner": {
+    "name": "Granite Manager",
+    "url": "https://granite-manager.com"
+  },
+  "metadata": {
+    "description": "Granite Manager, the CRM for countertop and stone fabricators, in your AI app."
+  },
+  "plugins": [
+    {
+      "name": "granite-manager",
+      "source": "./",
+      "description": "Work in Granite Manager from Claude Code: deals, customers, quotes, schedule, invoices and stones. Sign in once; no API key."
+    }
+  ]
+}

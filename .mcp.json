@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "granite-manager": {
+      "type": "http",
+      "url": "https://api.granite-manager.com/v1/mcp"
+    }
+  }
+}

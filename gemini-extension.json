@@ -1,0 +1,11 @@
+{
+  "name": "granite-manager",
+  "version": "1.0.0",
+  "description": "Work in Granite Manager from Gemini CLI: deals, customers, quotes, schedule, invoices and stones. Sign in once; no API key.",
+  "mcpServers": {
+    "granite-manager": {
+      "httpUrl": "https://api.granite-manager.com/v1/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

@@ -8,5 +8,11 @@
   },
   "homepage": "https://granite-manager.com",
   "repository": "https://github.com/Granite-manager/granite-manager-ai",
-  "keywords": ["crm", "countertops", "granite", "mcp"]
+  "keywords": [
+    "crm",
+    "countertops",
+    "granite",
+    "mcp"
+  ],
+  "license": "MIT"
 }

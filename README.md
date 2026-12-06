@@ -73,7 +73,31 @@ Add this to `~/.cursor/mcp.json` (or use **Add to Cursor** in Granite Manager's
 Any app that supports remote MCP servers with sign-in (OAuth) works the same
 way: add the server address and press **Allow**.
 
+## Grok Build
+
+```
+/plugin install granite-manager@xai-official
+```
+
+Then sign in when Grok Build asks, and press **Allow**.
+
 ## Disconnecting
 
 **My Account › AI apps › Connected apps › Disconnect.** The app stops working
 with your account at once.
+
+## What the plugin contains
+
+- One remote MCP server, `https://api.granite-manager.com/v1/mcp` (Streamable
+  HTTP). It is the only network endpoint. Sign-in is OAuth 2.1 with PKCE
+  (discovery at `/.well-known/oauth-protected-resource`); no credentials are
+  read from your machine, and no API key or password is stored by the plugin.
+- One skill (`skills/granite-manager`) and `GEMINI.md`: short notes telling the
+  agent how to use the server.
+- No hooks, commands, scripts or binaries.
+
+Privacy policy: https://granite-manager.com/privacy-policy
+
+## License
+
+MIT

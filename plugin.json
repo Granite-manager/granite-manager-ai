@@ -1,0 +1,44 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "granite-manager",
+  "version": "1.0.0",
+  "description": "Work in Granite Manager, the CRM for countertop fabricators, from ChatGPT: deals, customers, quotes, schedule, invoices, stones and slabs. Sign in with your Granite Manager account; ChatGPT sees and does only what you can in the app.",
+  "author": {
+    "name": "Granite Manager",
+    "url": "https://granite-manager.com"
+  },
+  "homepage": "https://granite-manager.com",
+  "repository": "https://github.com/Granite-manager/granite-manager-ai",
+  "license": "MIT",
+  "keywords": ["crm", "countertops", "granite", "quartz", "fabrication", "quotes", "invoices", "schedule"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Granite Manager",
+        "shortDescription": "CRM for countertop shops",
+        "longDescription": "Granite Manager is the CRM for countertop fabricators. Connect your account to ask about and work with your company's data in plain words: new leads and deals, customers, quotes and their totals, the install and template schedule, open and paid invoices, sales, and your stones and slabs.\n\nYou sign in with your Granite Manager account and press Allow. ChatGPT then acts as you: it sees and may do only what you can in the app, in your company. Anything that changes data or sends an email or text is shown to you first.",
+        "developerName": "Granite Manager",
+        "category": "Productivity",
+        "capabilities": [
+          "Find deals, leads and customers",
+          "Read quotes and their totals",
+          "See the install and template schedule",
+          "Check open and paid invoices",
+          "Look up stones, slabs, sinks and faucets",
+          "Add notes, tasks and events after you confirm"
+        ],
+        "websiteURL": "https://granite-manager.com",
+        "privacyPolicyURL": "https://granite-manager.com/privacy",
+        "termsOfServiceURL": "https://granite-manager.com/terms",
+        "defaultPrompt": [
+          "What installs do we have this week?",
+          "Which invoices are still unpaid?",
+          "Show my new leads from today"
+        ],
+        "brandColor": "#1F1F1F",
+        "composerIcon": "./assets/logo.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}

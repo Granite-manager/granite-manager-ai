@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "granite-manager": {
+      "type": "streamable-http",
+      "url": "https://api.granite-manager.com/v1/mcp",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "client": { "mode": "dcr" },
+            "authorizationUrl": "https://api.granite-manager.com/oauth/authorize",
+            "tokenUrl": "https://api.granite-manager.com/oauth/token",
+            "registrationUrl": "https://api.granite-manager.com/oauth/register",
+            "resource": "https://api.granite-manager.com/v1/mcp",
+            "baseScopes": ["granite"]
+          }
+        }
+      }
+    }
+  }
+}
